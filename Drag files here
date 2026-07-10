@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>New Life Project - Bangkit Kembali</title>
+
+<meta name="description" content="New Life Project adalah penggalangan dana untuk membantu membangun kembali usaha jual beli mobil secara transparan dan berkelanjutan.">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>New Life Project</h2>
+
+<button id="darkMode">🌙</button>
+</nav>
+
+<section class="hero">
+
+<h1>Membangun Kembali Harapan dan Usaha</h1>
+
+<p>
+Membantu membangun kembali usaha jual beli mobil yang pernah mengalami kebangkrutan akibat beban utang berbunga (riba).
+</p>
+
+<a href="#donasi" class="btn">
+Donasi Sekarang
+</a>
+
+</section>
+</header>
+
+
+<section class="card">
+
+<h2>Tentang Proyek</h2>
+
+<p>
+New Life Project dibuat sebagai usaha untuk memulai kembali bisnis jual beli mobil dengan cara yang lebih sehat, transparan, dan bertanggung jawab.
+</p>
+
+</section>
+
+
+
+<section class="card" id="donasi">
+
+<h2>Target Donasi</h2>
+
+<div class="progress">
+
+<div class="bar"></div>
+
+</div>
+
+<p>
+Target: Rp100.000.000
+</p>
+
+<p>
+Terkumpul: Rp0
+</p>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Penggunaan Dana</h2>
+
+<ul>
+
+<li>Modal pembelian kendaraan</li>
+
+<li>Biaya operasional usaha</li>
+
+<li>Pemasaran dan pengembangan bisnis</li>
+
+<li>Administrasi usaha</li>
+
+</ul>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Transparansi</h2>
+
+<p>
+Setiap perkembangan usaha dan penggunaan dana akan diperbarui secara berkala agar pendukung dapat melihat perkembangan proyek.
+</p>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Cara Berdonasi</h2>
+
+<p>
+Silakan hubungi pengelola untuk informasi rekening atau metode pembayaran.
+</p>
+
+<a class="btn" href="https://wa.me/" target="_blank">
+Hubungi WhatsApp
+</a>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Pertanyaan Umum</h2>
+
+<p>
+<strong>Apakah donasi mendapatkan keuntungan?</strong>
+<br>
+Tidak. Donasi bersifat sukarela tanpa imbal hasil.
+</p>
+
+<p>
+<strong>Apakah laporan akan diberikan?</strong>
+<br>
+Ya, perkembangan akan diperbarui secara transparan.
+</p>
+
+</section>
+
+
+
+<footer>
+
+<p>
+© 2026 New Life Project
+</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
